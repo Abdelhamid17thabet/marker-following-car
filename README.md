@@ -101,3 +101,9 @@ The changes to the original code and report are listed in [CHANGES.md](CHANGES.m
 ## Team
 
 Built by a team of five students at the German University in Cairo. This copy is published by Abdelhamid Thabet, one of the five. The other names will be added when each member agrees.
+
+## License
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+This project is under the [MIT License](LICENSE), with the agreement of the whole team.
