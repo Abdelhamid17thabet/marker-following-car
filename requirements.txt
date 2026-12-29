@@ -1,0 +1,3 @@
+opencv-contrib-python
+pyserial
+# On the Raspberry Pi the camera also needs picamera2, installed with: sudo apt install python3-picamera2
